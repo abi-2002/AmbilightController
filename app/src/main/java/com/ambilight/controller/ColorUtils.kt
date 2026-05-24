@@ -1,4 +1,4 @@
-package com.app.bleclient
+package com.ambilight.controller
 
 import android.graphics.Color as AndroidColor
 import androidx.compose.ui.graphics.Color

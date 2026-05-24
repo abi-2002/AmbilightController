@@ -1,4 +1,4 @@
-package com.app.bleclient
+package com.ambilight.controller
 
 import android.Manifest
 import android.annotation.SuppressLint

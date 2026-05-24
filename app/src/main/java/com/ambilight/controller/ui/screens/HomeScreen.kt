@@ -1,4 +1,4 @@
-package com.app.bleclient.ui.screens
+package com.ambilight.controller.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -43,7 +43,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
-import com.app.bleclient.ClassicBluetoothDevice
+import com.ambilight.controller.ClassicBluetoothDevice
 import kotlinx.coroutines.flow.StateFlow
 import kotlin.math.roundToInt
 

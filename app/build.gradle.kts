@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.app.bleclient"
+    namespace = "com.ambilight.controller"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.app.bleclient"
+        applicationId = "com.ambilight.controller"
         minSdk = 29
         targetSdk = 36
         versionCode = 1

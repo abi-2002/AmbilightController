@@ -1,4 +1,4 @@
-package com.app.bleclient.ui.screens
+package com.ambilight.controller.ui.screens
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -56,14 +56,14 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
-import com.app.bleclient.BluetoothConnectionState
-import com.app.bleclient.ClassicBluetoothDevice
-import com.app.bleclient.RgbColor
-import com.app.bleclient.parseHexColor
-import com.app.bleclient.toColorChannelOrNull
-import com.app.bleclient.toHsv
-import com.app.bleclient.toHexString
-import com.app.bleclient.toRgbColor
+import com.ambilight.controller.BluetoothConnectionState
+import com.ambilight.controller.ClassicBluetoothDevice
+import com.ambilight.controller.RgbColor
+import com.ambilight.controller.parseHexColor
+import com.ambilight.controller.toColorChannelOrNull
+import com.ambilight.controller.toHsv
+import com.ambilight.controller.toHexString
+import com.ambilight.controller.toRgbColor
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.StateFlow
 import kotlin.math.roundToInt

@@ -1,4 +1,4 @@
-package com.app.bleclient
+package com.ambilight.controller
 
 import android.Manifest
 import android.bluetooth.BluetoothAdapter
@@ -30,10 +30,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
-import com.app.bleclient.ui.screens.DeviceControlScreen
-import com.app.bleclient.ui.screens.DiscoveryScreen
-import com.app.bleclient.ui.screens.HomeScreen
-import com.app.bleclient.ui.theme.BLEClientTheme
+import com.ambilight.controller.ui.screens.DeviceControlScreen
+import com.ambilight.controller.ui.screens.DiscoveryScreen
+import com.ambilight.controller.ui.screens.HomeScreen
+import com.ambilight.controller.ui.theme.BLEClientTheme
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 

@@ -1,4 +1,4 @@
-package com.app.bleclient
+package com.ambilight.controller
 
 import androidx.lifecycle.ViewModel
 import kotlinx.coroutines.flow.MutableStateFlow

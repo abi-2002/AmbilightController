@@ -1,4 +1,4 @@
-package com.app.bleclient.ui.screens
+package com.ambilight.controller.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -31,8 +31,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.app.bleclient.BluetoothConnectionState
-import com.app.bleclient.ClassicBluetoothDevice
+import com.ambilight.controller.BluetoothConnectionState
+import com.ambilight.controller.ClassicBluetoothDevice
 import kotlinx.coroutines.flow.StateFlow
 
 @Composable

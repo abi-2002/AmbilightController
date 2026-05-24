@@ -1,4 +1,4 @@
-package com.app.bleclient
+package com.ambilight.controller
 
 import org.junit.Test
 
